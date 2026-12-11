@@ -1,0 +1,27 @@
+# Python / local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+.pytest_cache/
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Keep potentially sensitive datasets and generated outputs local by default
+/corpus/raw/*
+!/corpus/raw/.gitkeep
+/corpus/processed/*
+!/corpus/processed/.gitkeep
+/models/*
+!/models/.gitkeep
+/results/*
+!/results/.gitkeep
+
+# Local-only notes
+/docs/private/
